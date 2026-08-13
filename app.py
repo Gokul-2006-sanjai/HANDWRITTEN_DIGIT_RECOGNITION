@@ -27,8 +27,7 @@ running = True
 
 
 def preprocess_for_model(surface, x0, x1, y0, y1):
-    """Crop -> denoise/threshold -> aspect-ratio-safe resize to 20x20 ->
-    center by mass in 28x28 -> normalize. Mirrors MNIST's own preprocessing."""
+   
     img = pygame.surfarray.array3d(surface)[x0:x1, y0:y1]
     img = np.transpose(img, (1, 0, 2))
 

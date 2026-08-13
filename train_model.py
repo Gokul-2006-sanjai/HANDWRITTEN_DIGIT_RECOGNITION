@@ -21,12 +21,12 @@ print("Testing Labels  :", y_test.shape)
 X_train = X_train.astype("float32").reshape(-1, 28, 28, 1) / 255.0
 X_test = X_test.astype("float32").reshape(-1, 28, 28, 1) / 255.0
 
-# Clean, non-augmented validation split (keeps EarlyStopping/Checkpoint signal honest)
+
 X_tr, X_val, y_tr, y_val = train_test_split(
     X_train, y_train, test_size=0.2, random_state=SEED, stratify=y_train
 )
 
-# Mild augmentation -> generalizes to hand-drawn digits without distorting identity
+
 datagen = ImageDataGenerator(
     rotation_range=10, width_shift_range=0.10,
     height_shift_range=0.10, zoom_range=0.10, shear_range=8
@@ -91,7 +91,7 @@ for key_pair, title, ylabel in [
     plt.grid(True)
     plt.show()
 
-# Optional diagnostic: which digits get confused with which
+
 try:
     from sklearn.metrics import confusion_matrix
     import seaborn as sns

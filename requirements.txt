@@ -1,6 +1,7 @@
-tensorflow
-keras
-numpy
-matplotlib
-opencv-python
-pygame
+tensorflow>=2.15,<2.17
+numpy>=1.26,<2.0
+opencv-python>=4.9
+pygame>=2.5
+matplotlib>=3.8
+scikit-learn>=1.4
+seaborn>=0.13
